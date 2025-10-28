@@ -1,0 +1,15 @@
+# Ignore build directory
+/build/
+
+# Ignore object files and executables
+*.o
+*.so
+*.a
+*.out
+*.exe
+
+# Ignore CMake temporary files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
