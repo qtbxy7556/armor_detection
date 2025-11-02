@@ -9,16 +9,20 @@
 ../include/armor_detection.h
 opencv2/opencv.hpp
 -
+vector
+-
 iostream
 -
-
-/root/armor_detection/src/armor_detection.cpp
-armor_detection.h
-/root/armor_detection/src/armor_detection.h
 
 /root/armor_detection/src/main.cpp
 armor_detection.h
 /root/armor_detection/src/armor_detection.h
+opencv2/opencv.hpp
+-
+iostream
+-
+cmath
+-
 
 /usr/local/opencv4.5.4/include/opencv4/opencv2/calib3d.hpp
 opencv2/core.hpp
